@@ -25,7 +25,7 @@ public:
 
     vector<int> rightSideView(TreeNode* root) {
         vector<int>ans;
-        if(!root) return ans;
+        
 
         Rview(root,0,ans);
         return ans;
