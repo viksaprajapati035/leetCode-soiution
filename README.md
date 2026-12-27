@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/viksaprajapati035/leetCode-soiution/tree/master/0292-nim-game) |
 | [0509-fibonacci-number](https://github.com/viksaprajapati035/leetCode-soiution/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/viksaprajapati035/leetCode-soiution/tree/master/2235-add-two-integers) |
+| [3894-traffic-signal-color](https://github.com/viksaprajapati035/leetCode-soiution/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0344-reverse-string](https://github.com/viksaprajapati035/leetCode-soiution/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/viksaprajapati035/leetCode-soiution/tree/master/0389-find-the-difference) |
+| [3894-traffic-signal-color](https://github.com/viksaprajapati035/leetCode-soiution/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/viksaprajapati035/leetCode-soiution/tree/master/0258-add-digits) |
+| [3894-traffic-signal-color](https://github.com/viksaprajapati035/leetCode-soiution/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
